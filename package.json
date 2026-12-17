@@ -1,0 +1,36 @@
+{
+  "name": "mesh-warp",
+  "version": "0.1.0",
+  "description": "以雙三次 Catmull-Rom 插值實作二維網格變形、對稱編輯與軟筆刷。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist/index.js",
+    "dist/index.d.ts"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "mesh",
+    "warp",
+    "catmull-rom",
+    "interpolation",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/meshWarp.test.mjs",
+    "example": "npm run build && node examples/warp.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
